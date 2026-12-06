@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Music Space</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f0f8ff;
+            color: #333;
+            margin: 0;
+            padding: 20px;
+        }
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background-color: #007acc;
+            color: white;
+            padding: 10px 20px;
+            border-radius: 8px;
+        }
+        .lang-switcher select {
+            background: white;
+            color: #007acc;
+            border: none;
+            padding: 5px;
+            border-radius: 4px;
+        }
+        section {
+            background: white;
+            padding: 20px;
+            margin-top: 20px;
+            border-radius: 8px;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        }
+        h2 { color: #007acc; }
+        .service-card, .venue-card {
+            display: inline-block;
+            width: 45%;
+            margin: 10px 2%;
+            padding: 15px;
+            border: 1px solid #ccc;
+            border-radius: 6px;
+            text-align: center;
+        }
+        .price-section {
+            font-size: 1.2em;
+            font-weight: bold;
+            text-align: right;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Music Space</h1>
+    <div class="lang-switcher">
+        <select>
+            <option value="RU">RU</option>
+            <option value="HY">HY</option>
+            <option value="EN">EN</option>
+        </select>
+    </div>
+</header>
+
+<section>
+    <h2>Выберите стриминговый сервис</h2>
+    <div class="service-card">Yandex Music</div>
+    <div class="service-card">Apple Music</div>
+    <div class="service-card">YouTube Music</div>
+    <div class="service-card">Spotify</div>
+</section>
+
+<section>
+    <h2>Выберите заведение</h2>
+    <div class="venue-card">Ресторан</div>
+    <div class="venue-card">Кафе</div>
+    <div class="venue-card">Салон красоты</div>
+    <div class="venue-card">Другое</div>
+</section>
+
+<section>
+    <h2>Стоимость</h2>
+    <p>Цена за единицу: 700 AMD</p>
+    <div class="price-section">Итого: 2100 AMD</div>
+</section>
+
+</body>
+</html>y3
