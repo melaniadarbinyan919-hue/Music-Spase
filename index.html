@@ -34,4 +34,1710 @@
 
   --line: #e3bbbb;
 
-  --shadow: 0 18px 50px rgba(111,93,79
+  --shadow: 0 18px 50px rgba(111,93,79,.12);
+
+}
+
+* { box-sizing: border-box; }
+
+html { scroll-behavior: smooth; }
+
+body {
+
+  margin: 0;
+
+  background: var(--paper);
+
+  color: var(--ink);
+
+  font-family: 'DM Sans', sans-serif;
+
+  position: relative;
+
+  isolation: isolate;
+
+}
+
+button, a { font: inherit; }
+
+a { color: inherit; }
+
+.topbar {
+
+  max-width: 1240px;
+
+  margin: auto;
+
+  padding: 24px 34px;
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: space-between;
+
+  gap: 20px;
+
+  position: relative;
+
+  z-index: 2;
+
+}
+
+.brand {
+
+  display: flex;
+
+  align-items: center;
+
+  gap: 12px;
+
+  text-decoration: none;
+
+  font-family: Manrope, sans-serif;
+
+  font-weight: 800;
+
+  letter-spacing: .14em;
+
+  font-size: 17px;
+
+}
+
+.brand-mark {
+
+  width: 38px;
+
+  height: 38px;
+
+  border-radius: 50%;
+
+  background: var(--pink);
+
+  display: grid;
+
+  place-items: center;
+
+  color: white;
+
+}
+
+.lang {
+
+  border: 1px solid #d1b0aa;
+
+  background: transparent;
+
+  border-radius: 999px;
+
+  padding: 10px 14px;
+
+  color: var(--ink);
+
+  font-weight: 700;
+
+}
+
+.hero {
+
+  max-width: 1240px;
+
+  margin: 22px auto 0;
+
+  padding: 40px 34px 66px;
+
+  display: grid;
+
+  grid-template-columns: 1.15fr .85fr;
+
+  gap: 44px;
+
+  align-items: center;
+
+  position: relative;
+
+  z-index: 1;
+
+}
+
+.eyebrow {
+
+  font-size: 11px;
+
+  letter-spacing: .2em;
+
+  text-transform: uppercase;
+
+  color: var(--pink);
+
+  font-weight: 700;
+
+}
+
+h1, h2, h3, p { margin-top: 0; }
+
+h1 {
+
+  font-family: Manrope, sans-serif;
+
+  font-size: clamp(48px, 7vw, 88px);
+
+  line-height: .98;
+
+  letter-spacing: -.065em;
+
+  font-weight: 600;
+
+  margin: 24px 0;
+
+}
+
+h1 em {
+
+  font-style: normal;
+
+  color: var(--olive);
+
+}
+
+.hero-copy {
+
+  font-size: 17px;
+
+  line-height: 1.7;
+
+  color: var(--muted);
+
+  max-width: 530px;
+
+  margin-bottom: 30px;
+
+}
+
+.primary-link {
+
+  display: inline-flex;
+
+  align-items: center;
+
+  gap: 18px;
+
+  background: var(--olive);
+
+  color: white;
+
+  text-decoration: none;
+
+  border-radius: 999px;
+
+  padding: 16px 22px;
+
+  font-weight: 700;
+
+  transition: .2s;
+
+}
+
+.primary-link:hover {
+
+  transform: translateY(-2px);
+
+  background: #817f59;
+
+}
+
+.arrow { font-size: 20px; }
+
+.hero-art {
+
+  min-height: 390px;
+
+  border-radius: 48% 48% 18px 18px;
+
+  background: var(--rose);
+
+  position: relative;
+
+  overflow: hidden;
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+}
+
+.sun {
+
+  position: absolute;
+
+  width: 210px;
+
+  height: 210px;
+
+  border-radius: 50%;
+
+  background: var(--pink);
+
+  top: 38px;
+
+  right: 12%;
+
+}
+
+.arch {
+
+  position: absolute;
+
+  bottom: -45px;
+
+  width: 66%;
+
+  height: 75%;
+
+  border-radius: 48% 48% 0 0;
+
+  background: var(--olive);
+
+  z-index: 1;
+
+}
+
+.arch:before {
+
+  content: "";
+
+  position: absolute;
+
+  inset: 26px 26px 0;
+
+  border-radius: 48% 48% 0 0;
+
+  border: 1px solid rgba(255,255,255,.35);
+
+}
+
+.plant {
+
+  position: absolute;
+
+  z-index: 2;
+
+  bottom: 12%;
+
+  left: 13%;
+
+  width: 120px;
+
+  height: 190px;
+
+}
+
+.plant i {
+
+  position: absolute;
+
+  bottom: 0;
+
+  left: 52px;
+
+  width: 3px;
+
+  height: 155px;
+
+  background: var(--rose);
+
+  transform: rotate(5deg);
+
+}
+
+.plant b {
+
+  position: absolute;
+
+  width: 42px;
+
+  height: 74px;
+
+  border-radius: 100% 0 100% 0;
+
+  background: var(--olive);
+
+}
+
+.plant b:nth-child(2) {
+
+  left: 5px;
+
+  top: 35px;
+
+  transform: rotate(-42deg);
+
+}
+
+.plant b:nth-child(3) {
+
+  left: 56px;
+
+  top: 0;
+
+  transform: rotate(35deg) scaleX(-1);
+
+}
+
+.plant b:nth-child(4) {
+
+  left: 14px;
+
+  top: 100px;
+
+  transform: rotate(-48deg) scale(.8);
+
+}
+
+.art-note {
+
+  position: absolute;
+
+  z-index: 3;
+
+  right: 7%;
+
+  bottom: 10%;
+
+  background: var(--white);
+
+  padding: 16px 18px;
+
+  border-radius: 14px;
+
+  box-shadow: var(--shadow);
+
+  font-size: 12px;
+
+  letter-spacing: .08em;
+
+}
+
+.section {
+
+  max-width: 1240px;
+
+  margin: auto;
+
+  padding: 60px 34px;
+
+  position: relative;
+
+  z-index: 1;
+
+}
+
+.section-head {
+
+  display: flex;
+
+  justify-content: space-between;
+
+  align-items: end;
+
+  gap: 24px;
+
+  margin-bottom: 28px;
+
+}
+
+.section-head h2 {
+
+  font: 600 clamp(32px,4vw,48px)/1.05 Manrope,sans-serif;
+
+  letter-spacing: -.05em;
+
+  margin: 12px 0 0;
+
+  max-width: 600px;
+
+}
+
+.section-head p {
+
+  color: var(--muted);
+
+  max-width: 330px;
+
+  line-height: 1.6;
+
+  margin: 0;
+
+}
+
+.places {
+
+  display: grid;
+
+  grid-template-columns: repeat(4,1fr);
+
+  gap: 14px;
+
+}
+
+.place {
+
+  min-height: 190px;
+
+  background: var(--white);
+
+  border: 1px solid var(--line);
+
+  border-radius: 18px;
+
+  padding: 22px;
+
+  text-align: left;
+
+  cursor: pointer;
+
+  transition: .22s;
+
+  position: relative;
+
+  color: var(--ink);
+
+}
+
+.place:hover {
+
+  transform: translateY(-4px);
+
+  box-shadow: var(--shadow);
+
+}
+
+.place.active {
+
+  background: #f0d7d5;
+
+  border: 1.5px solid var(--pink);
+
+}
+
+.place-symbol {
+
+  width: 44px;
+
+  height: 44px;
+
+  border-radius: 50%;
+
+  display: grid;
+
+  place-items: center;
+
+  font-size: 20px;
+
+  background: var(--olive);
+
+  margin-bottom: 32px;
+
+}
+
+.place:nth-child(2) .place-symbol { background: var(--pink); }
+
+.place:nth-child(3) .place-symbol { background: var(--rose); }
+
+.place:nth-child(4) .place-symbol { background: #e3bbbb; }
+
+.place strong {
+
+  display: block;
+
+  font: 700 17px Manrope,sans-serif;
+
+}
+
+.place small {
+
+  display: block;
+
+  color: var(--muted);
+
+  margin-top: 7px;
+
+  line-height: 1.4;
+
+}
+
+.place .check {
+
+  position: absolute;
+
+  right: 18px;
+
+  top: 18px;
+
+  width: 22px;
+
+  height: 22px;
+
+  border: 1px solid #d1b0aa;
+
+  border-radius: 50%;
+
+  display: grid;
+
+  place-items: center;
+
+  font-size: 12px;
+
+}
+
+.place.active .check {
+
+  background: var(--olive);
+
+  color: white;
+
+  border-color: var(--olive);
+
+}
+
+.selection-status {
+
+  margin-top: 18px;
+
+  min-height: 24px;
+
+  color: var(--olive);
+
+  font-weight: 700;
+
+  font-size: 14px;
+
+}
+
+.music-panel {
+
+  background: var(--olive);
+
+  color: white;
+
+  border-radius: 26px;
+
+  padding: clamp(28px,5vw,58px);
+
+  display: grid;
+
+  grid-template-columns: 1fr .8fr;
+
+  gap: 40px;
+
+  align-items: center;
+
+  overflow: hidden;
+
+  position: relative;
+
+}
+
+.music-panel:after {
+
+  content: "";
+
+  position: absolute;
+
+  width: 360px;
+
+  height: 360px;
+
+  border-radius: 50%;
+
+  border: 1px solid rgba(255,250,240,.25);
+
+  right: -100px;
+
+  top: -140px;
+
+  box-shadow: 0 0 0 35px rgba(255,250,240,.06),
+
+              0 0 0 75px rgba(255,250,240,.04);
+
+}
+
+.music-panel .eyebrow { color: #f7efda; }
+
+.music-panel h2 {
+
+  font: 600 clamp(36px,5vw,58px)/1.02 Manrope,sans-serif;
+
+  letter-spacing: -.055em;
+
+  margin: 18px 0;
+
+}
+
+.music-panel p {
+
+  color: #fff4e8;
+
+  line-height: 1.7;
+
+  max-width: 470px;
+
+}
+
+.price-card {
+
+  position: relative;
+
+  z-index: 1;
+
+  background: var(--white);
+
+  color: var(--ink);
+
+  border-radius: 20px;
+
+  padding: 28px;
+
+  max-width: 380px;
+
+  justify-self: end;
+
+  width: 100%;
+
+  box-shadow: var(--shadow);
+
+}
+
+.service-label {
+
+  display: flex;
+
+  align-items: center;
+
+  gap: 10px;
+
+  font-weight: 800;
+
+  font-family: Manrope,sans-serif;
+
+  font-size: 18px;
+
+}
+
+.yandex-logo {
+
+  width: 34px;
+
+  height: 34px;
+
+  border-radius: 11px;
+
+  background: var(--rose);
+
+  color: var(--ink);
+
+  display: grid;
+
+  place-items: center;
+
+  font-weight: 900;
+
+  font-size: 20px;
+
+}
+
+.price {
+
+  font: 700 44px Manrope,sans-serif;
+
+  letter-spacing: -.05em;
+
+  margin: 24px 0 3px;
+
+}
+
+.price span {
+
+  font: 500 14px 'DM Sans',sans-serif;
+
+  color: var(--muted);
+
+  letter-spacing: 0;
+
+}
+
+.price-sub {
+
+  font-size: 13px;
+
+  color: var(--muted);
+
+  margin-bottom: 22px;
+
+}
+
+.outline-link {
+
+  display: flex;
+
+  justify-content: space-between;
+
+  align-items: center;
+
+  text-decoration: none;
+
+  border: 1px solid #d1b0aa;
+
+  border-radius: 999px;
+
+  padding: 14px 17px;
+
+  font-weight: 700;
+
+  transition: .2s;
+
+}
+
+.outline-link:hover { background: #f7e7e2; }
+
+.note {
+
+  font-size: 12px;
+
+  line-height: 1.6;
+
+  color: var(--muted);
+
+  margin: 18px 0 0;
+
+}
+
+.steps {
+
+  display: grid;
+
+  grid-template-columns: repeat(3,1fr);
+
+  gap: 16px;
+
+}
+
+.step {
+
+  padding: 24px;
+
+  border-top: 1px solid var(--rose);
+
+}
+
+.step-num {
+
+  font: 600 13px Manrope;
+
+  color: var(--olive);
+
+  letter-spacing: .1em;
+
+}
+
+.step h3 {
+
+  font: 700 20px Manrope;
+
+  margin: 18px 0 8px;
+
+}
+
+.step p {
+
+  font-size: 14px;
+
+  color: var(--muted);
+
+  line-height: 1.6;
+
+  margin: 0;
+
+}
+
+footer {
+
+  border-top: 1px solid var(--line);
+
+  max-width: 1240px;
+
+  margin: 20px auto 0;
+
+  padding: 28px 34px 40px;
+
+  display: flex;
+
+  justify-content: space-between;
+
+  gap: 20px;
+
+  color: var(--muted);
+
+  font-size: 12px;
+
+  position: relative;
+
+  z-index: 1;
+
+}
+
+/* МУЗЫКАЛЬНЫЕ НОТЫ */
+
+.music-notes {
+
+  position: fixed;
+
+  inset: 0;
+
+  z-index: 0;
+
+  pointer-events: none;
+
+  overflow: hidden;
+
+}
+
+.music-notes span {
+
+  position: absolute;
+
+  font-family: Georgia,serif;
+
+  line-height: 1;
+
+  color: var(--pink);
+
+  opacity: .28;
+
+  animation: floatNote 8s ease-in-out infinite;
+
+}
+
+.music-notes span:nth-child(1) {
+
+  left: 4%;
+
+  top: 17%;
+
+  font-size: 34px;
+
+}
+
+.music-notes span:nth-child(2) {
+
+  right: 7%;
+
+  top: 29%;
+
+  font-size: 46px;
+
+  color: var(--olive);
+
+  animation-delay: -3s;
+
+}
+
+.music-notes span:nth-child(3) {
+
+  left: 13%;
+
+  top: 68%;
+
+  font-size: 28px;
+
+  color: var(--ink);
+
+  animation-delay: -5s;
+
+}
+
+.music-notes span:nth-child(4) {
+
+  right: 16%;
+
+  top: 78%;
+
+  font-size: 38px;
+
+  animation-delay: -2s;
+
+}
+
+.music-notes span:nth-child(5) {
+
+  left: 48%;
+
+  top: 9%;
+
+  font-size: 25px;
+
+  color: var(--olive);
+
+  animation-delay: -4s;
+
+}
+
+.music-notes span:nth-child(6) {
+
+  right: 35%;
+
+  top: 55%;
+
+  font-size: 30px;
+
+  color: var(--ink);
+
+  animation-delay: -6s;
+
+}
+
+@keyframes floatNote {
+
+  0%,100% {
+
+    transform: translateY(0) rotate(-9deg);
+
+  }
+
+  50% {
+
+    transform: translateY(-14px) rotate(9deg);
+
+  }
+
+}
+
+@media(max-width:800px) {
+
+  .hero {
+
+    grid-template-columns: 1fr;
+
+    padding-top: 22px;
+
+    gap: 28px;
+
+  }
+
+  .hero-art { min-height: 300px; }
+
+  .places { grid-template-columns: repeat(2,1fr); }
+
+  .music-panel { grid-template-columns: 1fr; }
+
+  .price-card { justify-self: start; }
+
+  .section-head { display: block; }
+
+  .section-head p { margin-top: 14px; }
+
+  .steps { grid-template-columns: 1fr; }
+
+}
+
+@media(max-width:480px) {
+
+  .topbar { padding: 18px 20px; }
+
+  .hero,.section {
+
+    padding-left: 20px;
+
+    padding-right: 20px;
+
+  }
+
+  h1 { font-size: 53px; }
+
+  .hero-copy { font-size: 15px; }
+
+  .places { gap: 10px; }
+
+  .place {
+
+    padding: 16px;
+
+    min-height: 170px;
+
+  }
+
+  .place-symbol { margin-bottom: 24px; }
+
+  .music-panel { padding: 25px 20px; }
+
+  .price-card { padding: 22px; }
+
+  footer {
+
+    padding: 24px 20px;
+
+    display: block;
+
+  }
+
+  footer span {
+
+    display: block;
+
+    margin-top: 8px;
+
+  }
+
+}
+
+@media(prefers-reduced-motion:reduce) {
+
+  .music-notes span { animation: none; }
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="music-notes" aria-hidden="true">
+
+  <span>♪</span>
+
+  <span>♫</span>
+
+  <span>♬</span>
+
+  <span>♪</span>
+
+  <span>♫</span>
+
+  <span>♬</span>
+
+</div>
+
+<header class="topbar">
+
+  <a class="brand" href="#">
+
+    <span class="brand-mark">M</span>
+
+    <span>MUSIC SPACE</span>
+
+  </a>
+
+  <select class="lang" id="language" aria-label="Language">
+
+    <option value="ru">РУССКИЙ</option>
+
+    <option value="hy">ՀԱՅԵՐԵՆ</option>
+
+    <option value="en">ENGLISH</option>
+
+  </select>
+
+</header>
+
+<main>
+
+<section class="hero">
+
+  <div>
+
+    <div class="eyebrow" data-i18n="eyebrow">MUSIC FOR YOUR SPACE</div>
+
+    <h1 data-html="heroTitle">
+
+      Музыка, которая<br>
+
+      <em>создаёт атмосферу.</em>
+
+    </h1>
+
+    <p class="hero-copy" data-i18n="heroText">
+
+      Подберите настроение для своего пространства.
+
+      Мы поможем сделать каждый визит особенным.
+
+    </p>
+
+    <a class="primary-link" href="#places">
+
+      <span data-i18n="heroButton">Подобрать музыку</span>
+
+      <span class="arrow">↘</span>
+
+    </a>
+
+  </div>
+
+  <div class="hero-art" aria-hidden="true">
+
+    <div class="sun"></div>
+
+    <div class="arch"></div>
+
+    <div class="plant"><i></i><b></b><b></b><b></b></div>
+
+    <div class="art-note">A GOOD PLACE HAS A SOUND</div>
+
+  </div>
+
+</section>
+
+<section class="section" id="places">
+
+  <div class="section-head">
+
+    <div>
+
+      <div class="eyebrow" data-i18n="stepOne">01 / YOUR SPACE</div>
+
+      <h2 data-i18n="placesTitle">
+
+        Для какого пространства ищем музыку?
+
+      </h2>
+
+    </div>
+
+    <p data-i18n="placesText">
+
+      Выберите тип заведения — настроение подберём
+
+      под атмосферу вашего места.
+
+    </p>
+
+  </div>
+
+  <div class="places">
+
+    <button class="place" type="button" data-place="salon">
+
+      <span class="check">✓</span>
+
+      <span class="place-symbol">✳</span>
+
+      <strong data-i18n="salon">Салон красоты</strong>
+
+      <small data-i18n="salonDesc">Спокойствие, забота и эстетика</small>
+
+    </button>
+
+    <button class="place" type="button" data-place="cafe">
+
+      <span class="check">✓</span>
+
+      <span class="place-symbol">☕</span>
+
+      <strong data-i18n="cafe">Кафе</strong>
+
+      <small data-i18n="cafeDesc">Лёгкий ритм на каждый день</small>
+
+    </button>
+
+    <button class="place" type="button" data-place="restaurant">
+
+      <span class="check">✓</span>
+
+      <span class="place-symbol">◒</span>
+
+      <strong data-i18n="restaurant">Ресторан</strong>
+
+      <small data-i18n="restaurantDesc">Вкусная атмосфера и настроение</small>
+
+    </button>
+
+    <button class="place" type="button" data-place="store">
+
+      <span class="check">✓</span>
+
+      <span class="place-symbol">⌂</span>
+
+      <strong data-i18n="store">Магазин</strong>
+
+      <small data-i18n="storeDesc">Музыка для приятных покупок</small>
+
+    </button>
+
+  </div>
+
+  <div class="selection-status" id="selectionStatus"></div>
+
+</section>
+
+<section class="section" id="music">
+
+  <div class="music-panel">
+
+    <div>
+
+      <div class="eyebrow" data-i18n="stepTwo">02 / MUSIC SERVICE</div>
+
+      <h2 data-html="musicTitle">
+
+        Ваш звук.<br>Ваше пространство.
+
+      </h2>
+
+      <p data-i18n="musicText">
+
+        Выберите музыкальный сервис и откройте
+
+        подготовленный плейлист.
+
+      </p>
+
+    </div>
+
+    <div class="price-card">
+
+      <div class="service-label">
+
+        <span class="yandex-logo">Я</span>
+
+        <span data-i18n="yandexName">Яндекс Музыка</span>
+
+      </div>
+
+      <div class="price">
+
+        700 ֏ <span data-i18n="perMonth">/ месяц</span>
+
+      </div>
+
+      <div class="price-sub" data-i18n="subscription">
+
+        Подписка на музыкальный сервис
+
+      </div>
+
+      <a class="outline-link"
+
+         href="https://music.yandex.ru/playlists/3cf31420-6add-7df1-a959-a616b3e02ae1?ref_id=47F31E34-1392-4C9C-8FF1-1CEF13EAE6DE&utm_medium=copy_link"
+
+         target="_blank"
+
+         rel="noopener noreferrer">
+
+        <span data-i18n="openPlaylist">Открыть плейлист</span>
+
+        <span>↗</span>
+
+      </a>
+
+      <p class="note" data-i18n="priceNote">
+
+        Стоимость указана за месяц. Для подключения
+
+        и условий использования музыки в коммерческом
+
+        пространстве свяжитесь с администратором.
+
+      </p>
+
+    </div>
+
+  </div>
+
+</section>
+
+<section class="section">
+
+  <div class="section-head">
+
+    <div>
+
+      <div class="eyebrow" data-i18n="stepThree">03 / SIMPLE PROCESS</div>
+
+      <h2 data-i18n="howTitle">Всё просто.</h2>
+
+    </div>
+
+    <p data-i18n="howIntro">
+
+      Несколько шагов — и у вашего пространства
+
+      появится собственное музыкальное настроение.
+
+    </p>
+
+  </div>
+
+  <div class="steps">
+
+    <div class="step">
+
+      <span class="step-num">01</span>
+
+      <h3 data-i18n="how1Title">Выберите место</h3>
+
+      <p data-i18n="how1Text">
+
+        Расскажите, где будет звучать музыка:
+
+        в салоне, кафе, ресторане или магазине.
+
+      </p>
+
+    </div>
+
+    <div class="step">
+
+      <span class="step-num">02</span>
+
+      <h3 data-i18n="how2Title">Выберите сервис</h3>
+
+      <p data-i18n="how2Text">
+
+        Откройте Яндекс Музыку и ознакомьтесь с плейлистом.
+
+      </p>
+
+    </div>
+
+    <div class="step">
+
+      <span class="step-num">03</span>
+
+      <h3 data-i18n="how3Title">Создайте атмосферу</h3>
+
+      <p data-i18n="how3Text">
+
+        Используйте музыку, которая поддерживает
+
+        стиль и настроение вашего пространства.
+
+      </p>
+
+    </div>
+
+  </div>
+
+</section>
+
+</main>
+
+<footer>
+
+  <strong>MUSIC SPACE</strong>
+
+  <span data-i18n="footer">
+
+    Музыка для мест, куда хочется возвращаться.
+
+  </span>
+
+  <span>© 2026</span>
+
+</footer>
+
+<script>
+
+const translations = {
+
+ru: {
+
+eyebrow: "MUSIC FOR YOUR SPACE",
+
+heroTitle: "Музыка, которая<br><em>создаёт атмосферу.</em>",
+
+heroText: "Подберите настроение для своего пространства. Мы поможем сделать каждый визит особенным — от первого приветствия до последней минуты.",
+
+heroButton: "Подобрать музыку",
+
+stepOne: "01 / YOUR SPACE",
+
+placesTitle: "Для какого пространства ищем музыку?",
+
+placesText: "Выберите тип заведения — настроение подберём под атмосферу вашего места.",
+
+salon: "Салон красоты",
+
+salonDesc: "Спокойствие, забота и эстетика",
+
+cafe: "Кафе",
+
+cafeDesc: "Лёгкий ритм на каждый день",
+
+restaurant: "Ресторан",
+
+restaurantDesc: "Вкусная атмосфера и настроение",
+
+store: "Магазин",
+
+storeDesc: "Музыка для приятных покупок",
+
+chosen: "Вы выбрали: ",
+
+stepTwo: "02 / MUSIC SERVICE",
+
+musicTitle: "Ваш звук.<br>Ваше пространство.",
+
+musicText: "Выберите музыкальный сервис и откройте подготовленный плейлист. Ссылка ведёт прямо в Яндекс Музыку.",
+
+yandexName: "Яндекс Музыка",
+
+perMonth: "/ месяц",
+
+subscription: "Подписка на музыкальный сервис",
+
+openPlaylist: "Открыть плейлист",
+
+priceNote: "Стоимость указана за месяц. Для подключения и условий использования музыки в коммерческом пространстве свяжитесь с администратором.",
+
+stepThree: "03 / SIMPLE PROCESS",
+
+howTitle: "Всё просто.",
+
+howIntro: "Несколько шагов — и у вашего пространства появится собственное музыкальное настроение.",
+
+how1Title: "Выберите место",
+
+how1Text: "Расскажите, где будет звучать музыка: в салоне, кафе, ресторане или магазине.",
+
+how2Title: "Выберите сервис",
+
+how2Text: "Откройте Яндекс Музыку и ознакомьтесь с плейлистом.",
+
+how3Title: "Создайте атмосферу",
+
+how3Text: "Используйте музыку, которая поддерживает стиль и настроение вашего пространства.",
+
+footer: "Музыка для мест, куда хочется возвращаться."
+
+},
+
+hy: {
+
+eyebrow: "ԵՐԱԺՇՏՈՒԹՅՈՒՆ ՁԵՐ ՏԱՐԱԾՔԻ ՀԱՄԱՐ",
+
+heroTitle: "Երաժշտություն, որը<br><em>ստեղծում է մթնոլորտ։</em>",
+
+heroText: "Ընտրեք ձեր տարածքի տրամադրությունը։ Մենք կօգնենք յուրաքանչյուր այցը դարձնել յուրահատուկ՝ առաջին ողջույնից մինչև վերջին պահը։",
+
+heroButton: "Ընտրել երաժշտություն",
+
+stepOne: "01 / ՁԵՐ ՏԱՐԱԾՔԸ",
+
+placesTitle: "Ո՞ր տարածքի համար ենք ընտրում երաժշտություն։",
+
+placesText: "Ընտրեք հաստատության տեսակը, իսկ տրամադրությունը կհամապատասխանեցնենք ձեր վայրին։",
+
+salon: "Գեղեցկության սրահ",
+
+salonDesc: "Հանգստություն, խնամք և գեղագիտություն",
+
+cafe: "Սրճարան",
+
+cafeDesc: "Թեթև ռիթմ ամեն օրվա համար",
+
+restaurant: "Ռեստորան",
+
+restaurantDesc: "Համեղ մթնոլորտ և տրամադրություն",
+
+store: "Խանութ",
+
+storeDesc: "Երաժշտություն հաճելի գնումների համար",
+
+chosen: "Դուք ընտրել եք՝ ",
+
+stepTwo: "02 / ԵՐԱԺՇՏԱԿԱՆ ՀԱՐԹԱԿ",
+
+musicTitle: "Ձեր ձայնը։<br>Ձեր տարածքը։",
+
+musicText: "Ընտրեք երաժշտական հարթակը և բացեք պատրաստված երգացանկը։ Հղումը տանում է անմիջապես Yandex Music։",
+
+yandexName: "Yandex Music",
+
+perMonth: "/ ամիս",
+
+subscription: "Երաժշտական ծառայության բաժանորդագրություն",
+
+openPlaylist: "Բացել երգացանկը",
+
+priceNote: "Գինը նշված է ամսական։ Առևտրային տարածքում երաժշտություն օգտագործելու պայմանների և միացման համար կապվեք ադմինիստրատորի հետ։",
+
+stepThree: "03 / ՊԱՐԶ ԳՈՐԾԸՆԹԱՑ",
+
+howTitle: "Ամեն ինչ պարզ է։",
+
+howIntro: "Մի քանի քայլ, և ձեր տարածքը կունենա իր երաժշտական տրամադրությունը։",
+
+how1Title: "Ընտրեք վայրը",
+
+how1Text: "Նշեք, թե որտեղ է հնչելու երաժշտությունը՝ սրահում, սրճարանում, ռեստորանում կամ խանութում։",
+
+how2Title: "Ընտրեք հարթակը",
+
+how2Text: "Բացեք Yandex Music-ը և ծանոթացեք երգացանկին։",
+
+how3Title: "Ստեղծեք մթնոլորտ",
+
+how3Text: "Օգտագործեք երաժշտություն, որը համապատասխանում է ձեր տարածքի ոճին և տրամադրությանը։",
+
+footer: "Երաժշտություն այն վայրերի համար, ուր ուզում ես վերադառնալ։"
+
+},
+
+en: {
+
+eyebrow: "MUSIC FOR YOUR SPACE",
+
+heroTitle: "Music that<br><em>sets the atmosphere.</em>",
+
+heroText: "Find the right mood for your space. Make every visit feel special — from the first hello to the final moment.",
+
+heroButton: "Find your music",
+
+stepOne: "01 / YOUR SPACE",
+
+placesTitle: "What kind of space are we choosing music for?",
+
+placesText: "Choose your venue type and we’ll match the mood to the character of your place.",
+
+salon: "Beauty salon",
+
+salonDesc: "Calm, care and aesthetics",
+
+cafe: "Café",
+
+cafeDesc: "An easy rhythm for every day",
+
+restaurant: "Restaurant",
+
+restaurantDesc: "A memorable dining atmosphere",
+
+store: "Store",
+
+storeDesc: "Music for a pleasant shopping experience",
+
+chosen: "You selected: ",
+
+stepTwo: "02 / MUSIC SERVICE",
+
+musicTitle: "Your sound.<br>Your space.",
+
+musicText: "Choose your music service and open the curated playlist. The link takes you directly to Yandex Music.",
+
+yandexName: "Yandex Music",
+
+perMonth: "/ month",
+
+subscription: "Music service subscription",
+
+openPlaylist: "Open playlist",
+
+priceNote: "Price shown per month. For setup and information about music use in commercial venues, please contact the administrator.",
+
+stepThree: "03 / SIMPLE PROCESS",
+
+howTitle: "It’s simple.",
+
+howIntro: "Just a few steps to give your space its own musical identity.",
+
+how1Title: "Choose your venue",
+
+how1Text: "Tell us where the music will play: a salon, café, restaurant or store.",
+
+how2Title: "Choose a service",
+
+how2Text: "Open Yandex Music and explore the playlist.",
+
+how3Title: "Set the atmosphere",
+
+how3Text: "Choose music that supports the style and mood of your space.",
+
+footer: "Music for places you want to return to."
+
+}
+
+};
+
+let selectedPlace = "";
+
+const langSelect = document.getElementById("language");
+
+function applyLanguage(lang) {
+
+  document.documentElement.lang = lang;
+
+  document.querySelectorAll("[data-i18n]").forEach(el => {
+
+    const key = el.dataset.i18n;
+
+    if (translations[lang][key] !== undefined) {
+
+      el.textContent = translations[lang][key];
+
+    }
+
+  });
+
+  document.querySelectorAll("[data-html]").forEach(el => {
+
+    const key = el.dataset.html;
+
+    if (translations[lang][key] !== undefined) {
+
+      el.innerHTML = translations[lang][key];
+
+    }
+
+  });
+
+  updateSelection();
+
+}
+
+function updateSelection() {
+
+  const status = document.getElementById("selectionStatus");
+
+  status.textContent = selectedPlace
+
+    ? translations[langSelect.value].chosen +
+
+      translations[langSelect.value][selectedPlace]
+
+    : "";
+
+}
+
+langSelect.addEventListener("change", e => {
+
+  applyLanguage(e.target.value);
+
+});
+
+document.querySelectorAll(".place").forEach(button => {
+
+  button.addEventListener("click", () => {
+
+    selectedPlace = button.dataset.place;
+
+    document.querySelectorAll(".place").forEach(item => {
+
+      item.classList.toggle("active", item === button);
+
+    });
+
+    updateSelection();
+
+  });
+
+});
+
+applyLanguage("ru");
+
+</script>
+
+</body>
+
+</html>
