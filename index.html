@@ -230,22 +230,3 @@
     function translateSite() {
         const lang = document.getElementById('language').value;
         const t = translations[lang];
-
-        document.getElementById('site-title').innerText = t.title;
-        document.getElementById('section-1-title').innerText = t.sec1;
-        document.getElementById('loc-salon').innerText = t.salon;
-        document.getElementById('loc-cafe').innerText = t.cafe;
-        document.getElementById('loc-restaurant').innerText = t.restaurant;
-        document.getElementById('loc-store').innerText = t.store;
-        document.getElementById('yandex-title').innerText = t.yandexTitle;
-        document.getElementById('yandex-desc').innerText = t.yandexDesc;
-        document.getElementById('yandex-adaptive-btn').innerText = t.yandexBtn;
-
-        if (selectedLocationName) {
-            document.getElementById('selected-location-display').innerText = t.chosen + selectedLocationName;
-        }
-    }
-</script>
-
-</body>
-</html>
